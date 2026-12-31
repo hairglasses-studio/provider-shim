@@ -1,5 +1,7 @@
 # provider-shim
 
+> **Maintenance has ended.** The source and documentation remain available for existing Go imports and reference. No further releases or fixes are planned.
+
 [![ci](https://github.com/hairglasses-studio/provider-shim/actions/workflows/ci.yml/badge.svg)](https://github.com/hairglasses-studio/provider-shim/actions/workflows/ci.yml) [![Go Reference](https://pkg.go.dev/badge/github.com/hairglasses-studio/provider-shim.svg)](https://pkg.go.dev/github.com/hairglasses-studio/provider-shim) [![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
 
 Normalizes Claude, Codex, and Gemini CLI behavior behind one `Shim`
